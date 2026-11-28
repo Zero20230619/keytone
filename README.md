@@ -2,6 +2,8 @@
 
 在笔记本自带键盘上打字时，实时播放机械键盘风格的敲击声。程序常驻系统托盘，在浏览器、Word、记事本、IDE 等任意前台窗口中都能触发；支持内置音效、自定义 WAV/MP3、音量调节、空格/回车/退格的独立音效、全局静音快捷键和开机自启动。
 
+**GitHub 仓库：** <https://github.com/Zero20230619/keytone>
+
 ![KeyTone 设置界面](docs/screenshot.png)
 
 ## 1. 方案概览
@@ -118,10 +120,11 @@ keytone/
 
 ## 4. 从源码运行
 
-在 PowerShell 中进入项目目录：
+先克隆公开仓库（或解压下载的源码包），在 PowerShell 中进入项目目录：
 
 ```powershell
-cd D:\Windows\Desktop\Code\keytone
+git clone https://github.com/Zero20230619/keytone.git
+cd keytone
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -287,10 +290,9 @@ assets\presets\
 
 ### 7.1 一键打包
 
-双击 `build.bat`，或在 PowerShell 中：
+双击 `build.bat`，或在项目目录的 PowerShell 中：
 
 ```powershell
-cd D:\Windows\Desktop\Code\keytone
 .\build.ps1
 ```
 
