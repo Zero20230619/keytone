@@ -1,0 +1,30 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '080404b0',
+        [
+          StringStruct('CompanyName', 'KeyTone'),
+          StringStruct('FileDescription', 'KeyTone 机械键盘音效'),
+          StringStruct('FileVersion', '1.0.0.0'),
+          StringStruct('InternalName', 'KeyTone'),
+          StringStruct('LegalCopyright', ''),
+          StringStruct('OriginalFilename', 'KeyTone.exe'),
+          StringStruct('ProductName', 'KeyTone 机械键盘音效'),
+          StringStruct('ProductVersion', '1.0.0.0')
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)
